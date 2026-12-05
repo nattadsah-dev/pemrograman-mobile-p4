@@ -1,5 +1,9 @@
 TUGAS RUTIN 4 MEMBUAT SISTEM PARKIR
 
+Nama  : Natasha Patricia Nainggolan
+NIM   : 4243550006
+Kelas  : PSIK 24 C
+
 sistem ini membuat simulasi sistem parkir seperti kendaraan masuk dan kendaraan keluar, biaya parkir per jam, member mendapat potongan harga, dan setiap kejadian yg ditampilkan di layar pos jaga. 
 
 ## Cara Menjalankan
